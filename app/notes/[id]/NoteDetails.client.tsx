@@ -3,7 +3,7 @@
 import { useQuery } from "@tanstack/react-query";
 import { useParams } from "next/navigation";
 
-import { noteDetailsQueryOptions } from "../../lib/noteQueries";
+import { noteDetailsQueryOptions } from "../../../lib/noteQueries";
 import css from "./NoteDetails.module.css";
 
 const dateFormatter = new Intl.DateTimeFormat("en-GB", {

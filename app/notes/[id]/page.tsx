@@ -8,7 +8,7 @@ import { Suspense } from "react";
 
 import { noteDetailsQueryOptions } from "../../../lib/noteQueries";
 import Loading from "../../loading";
-import NoteDetailsClient from "../NoteDetails.client";
+import NoteDetailsClient from "./NoteDetails.client";
 
 interface NoteDetailsPageProps {
   params: Promise<{ id: string }>;
